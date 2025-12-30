@@ -2,9 +2,15 @@
 
 [ext_resource type="Script" path="res://scripts/player.gd" id="1_script"]
 [ext_resource type="Texture2D" uid="uid://cpsckge85y51c" path="res://icon.svg" id="2_icon"]
-[ext_resource type="Script" path="res://scripts/spell_caster.gd" id="3_caster"]
-[ext_resource type="Script" path="res://scripts/status_manager.gd" id="4_status"]
-[ext_resource type="Script" path="res://scripts/health_component.gd" id="5_health"]
+[ext_resource type="Script" path="res://scripts/spell_system/spell_caster.gd" id="3_caster"]
+[ext_resource type="Script" path="res://scripts/spell_system/status_manager.gd" id="4_status"]
+[ext_resource type="Script" path="res://scripts/spell_system/health_component.gd" id="5_health"]
+[ext_resource type="Resource" path="res://resources/spells/fireball.tres" id="6_spell1"]
+[ext_resource type="Resource" path="res://resources/spells/windball.tres" id="7_spell2"]
+[ext_resource type="Resource" path="res://resources/spells/waterball.tres" id="8_spell3"]
+[ext_resource type="Resource" path="res://resources/spells/stone_wall.tres" id="9_spell4"]
+[ext_resource type="Resource" path="res://resources/spells/earth_hole.tres" id="10_spell5"]
+[ext_resource type="Resource" path="res://resources/spells/life_bloom.tres" id="11_spell6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
 size = Vector2(64, 64)
@@ -22,6 +28,7 @@ shape = SubResource("RectangleShape2D_1")
 [node name="SpellCaster" type="Node2D" parent="." node_paths=PackedStringArray("player")]
 script = ExtResource("3_caster")
 player = NodePath("..")
+spell_slots = Array[Resource]([ExtResource("6_spell1"), ExtResource("7_spell2"), ExtResource("8_spell3"), ExtResource("9_spell4"), ExtResource("10_spell5"), ExtResource("11_spell6")])
 
 [node name="StatusManager" type="Node" parent="."]
 script = ExtResource("4_status")

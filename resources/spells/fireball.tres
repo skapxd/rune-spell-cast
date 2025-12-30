@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SpellResource" load_steps=4 format=3 uid="uid://c5wa2hniuptip"]
+
+[ext_resource type="Script" uid="uid://dp7knx5l05r1j" path="res://scripts/spell_system/resources/spell_resource.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/spells/projectile_generic.tscn" id="2_scene"]
+[ext_resource type="Resource" path="res://resources/effects/burn_default.tres" id="3_effect"]
+
+[resource]
+script = ExtResource("1_script")
+spell_name = "Fireball"
+color = Color(1, 0, 0, 1)
+element = "Fire"
+projectile_speed = 300.0
+projectile_scene = ExtResource("2_scene")
+status_effect = ExtResource("3_effect")

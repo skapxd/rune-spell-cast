@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="SnareEffect" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/spell_system/effects/snare_effect.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+duration = 2.0
+effect_color = Color(1, 1, 1, 1)

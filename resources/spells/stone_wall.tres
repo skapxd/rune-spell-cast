@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SpellResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/spell_system/resources/spell_resource.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/spells/stone_wall.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_script")
+spell_name = "Stone Wall"
+color = Color(1, 1, 1, 1)
+cooldown = 2.0
+damage = 0.0
+healing = 0.0
+element = "Earth"
+cast_type = 2
+projectile_speed = 400.0
+knockback_force = 0.0
+spawn_scene = ExtResource("2_scene")
+spawn_duration = 5.0

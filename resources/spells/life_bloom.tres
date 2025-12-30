@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SpellResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/spell_system/resources/spell_resource.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+spell_name = "Life Bloom"
+color = Color(0, 1, 0, 1)
+cooldown = 1.0
+damage = 0.0
+healing = 20.0
+element = "Nature"
+cast_type = 1
+projectile_speed = 400.0
+knockback_force = 0.0
+spawn_duration = 5.0

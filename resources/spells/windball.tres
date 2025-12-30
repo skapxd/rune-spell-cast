@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SpellResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/spell_system/resources/spell_resource.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/spells/projectile_generic.tscn" id="2_scene"]
+
+[resource]
+script = ExtResource("1_script")
+spell_name = "Windball"
+color = Color(1, 1, 1, 1)
+cooldown = 0.5
+damage = 0.0
+healing = 0.0
+element = "Wind"
+cast_type = 0
+projectile_speed = 600.0
+projectile_scene = ExtResource("2_scene")
+knockback_force = 400.0
+spawn_duration = 5.0

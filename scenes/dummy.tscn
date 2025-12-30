@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" path="res://scripts/dummy.gd" id="1_script"]
 [ext_resource type="Texture2D" uid="uid://cpsckge85y51c" path="res://icon.svg" id="2_icon"]
-[ext_resource type="Script" path="res://scripts/status_manager.gd" id="3_status"]
-[ext_resource type="Script" path="res://scripts/health_component.gd" id="4_health"]
+[ext_resource type="Script" path="res://scripts/spell_system/status_manager.gd" id="3_status"]
+[ext_resource type="Script" path="res://scripts/spell_system/health_component.gd" id="4_health"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
 size = Vector2(64, 64)
