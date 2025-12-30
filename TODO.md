@@ -4,7 +4,7 @@
 
 **Configuración de la Escena:**
 
-* **Entorno:** Arena vacía 2D/3D (Vista cenital).  
+* **Entorno:** Arena vacía 2D (Vista cenital).  
 * **Actores:**  
   * Player 1 (Caster): Controlado por el usuario. Emisor de los hechizos.  
   * Player 2 (Dummy/Enemigo): IA básica o estático con física activa. Receptor de impactos.
